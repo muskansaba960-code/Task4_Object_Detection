@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Object Detection & Tracking</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+    <!-- COCO-SSD Model -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Object Detection & Tracking</h1>
+    <p>Real-time object detection using AI model</p>
+
+    <div class="video-box">
+        <video id="video" autoplay muted></video>
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="controls">
+        <button onclick="startDetection()">Start Detection</button>
+        <button onclick="stopCamera()">Stop</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
